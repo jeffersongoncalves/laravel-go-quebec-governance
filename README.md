@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Governance
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-governance?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-governance/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-governance/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-governance/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-governance?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 governance for [Laravel for Go](https://go.laravel.com): the business, the person in charge of the protection of personal information (s. 3.1), your governance policies and practices (s. 3.2) and each processing activity, joined with the personal information declared on the [laravel-go-quebec](https://github.com/jeffersongoncalves/laravel-go-quebec) models it processes. `Gaps` lists what the governance duties still miss, `quebec:governance` prints it all, and `PrivacyPolicy` renders a privacy policy in English or French.
 
 Go port of [jeffersongoncalves/laravel-quebec-governance](https://github.com/jeffersongoncalves/laravel-quebec-governance).
